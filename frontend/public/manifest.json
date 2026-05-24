@@ -1,0 +1,12 @@
+{
+  "name": "EduBuddy — AD Preparation",
+  "short_name": "EduBuddy",
+  "description": "Bangladesh Bank AD Exam Preparation Platform",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0f3d22",
+  "theme_color": "#1a6b3c",
+  "icons": [
+    { "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
